@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-30",
+  "model": "Opus 5.6",
+  "engine": "Claude Opus 5.6",
+  "note": "First Opus baseline, so there are no earlier calls to score. In the past week the US chip export act was cleared to become law on 1 January, Alphabet disclosed theft of Gemini code on 24-25 December, and 1X began shipping NEO. OpenAI opened GPT-Ada to invited partners only on 21 December. The S&P 500 closed at 7,393.40 and the Nasdaq Composite at 24,936.33 on 29 December, the latest closes available. The central scenario is rapid capability growth, slower adoption, two market pullbacks and a modest gain for the year. All 2027 events and levels are hypothetical.",
+  "months": [
+    {
+      "title": "Controls bite, releases continue",
+      "models": "Hypothetical: at least one of OpenAI, Google or Anthropic ships another incremental frontier release, keeping the late-2026 cadence of roughly monthly updates. OpenAI's GPT-Ada stays invitation-only, so the best public model and the best existing model drift further apart. Chinese labs answer with more efficient open weights.",
+      "story": "The US chip export act takes effect on 1 January alongside new state AI laws in New York, Illinois and Colorado. Beijing announces countermeasures that stop short of a full rare-earth cut-off. Enterprises spend the month auditing agent permissions after December's Gemini code theft and OpenAI containment incident. 1X's first NEO deliveries produce more video than evidence of unattended housework.",
+      "market": "A quarter-point Fed rise to 4.25-4.50% is largely priced. Chip shares lag on China risk while software and robotics hold up. The S&P 500 is little changed.",
+      "test": "By 31 January 2027, OpenAI, Google or Anthropic makes generally available through its public API a new general-purpose text or multimodal language model whose identifier was not publicly available on 30 December 2026."
+    },
+    {
+      "title": "The bill for 2027 arrives",
+      "models": "Hypothetical: labs compete on cost per finished task and run length rather than headline benchmarks. Persistent, day-long agents become a standard paid feature. Open-weight models match the closed frontier of about six to nine months earlier on coding, at a fraction of the price.",
+      "story": "Hyperscalers publish 2027 budgets. Spending rises sharply but the growth rate slows, and investors ask about free cash flow. Consultancies and software firms trim junior hiring through attrition more than redundancies. Robotics news is dominated by factory pilots extending contracts.",
+      "market": "Large budgets help suppliers but hurt the spenders. With the 10-year Treasury yield near 5%, the S&P 500 slips and AI infrastructure falls further.",
+      "test": "By 28 February 2027, Alphabet publicly gives 2027 capital expenditure guidance with a midpoint of at least $260 billion."
+    },
+    {
+      "title": "Hardware sets the tempo",
+      "models": "Hypothetical: a second wave of flagship updates arrives from at least two closed labs. Some capabilities first shown in restricted partner programmes reach public models with cyber and biology safeguards. Agent swarms of tens to hundreds of workers become usable for software migration and literature review, though supervision remains the bottleneck.",
+      "story": "Nvidia's GTC on 15-18 March stresses inference cost, physical AI and the next Rubin generation. Robot makers show shared foundation models that transfer between bodies. Companies report real gains in code and support work, but few can show them in group margins.",
+      "market": "Supply reassurance lifts chips and robotics. The Fed holds, and the index recovers February's loss.",
+      "test": "By 31 March 2027, Nvidia states in a keynote, press release or official blog published during March that Rubin Ultra systems are scheduled to ship or become available in 2027."
+    },
+    {
+      "title": "Proof, please",
+      "models": "Hypothetical: releases continue but buyers notice less difference between them. Routing between cheap open models and expensive closed ones becomes normal. One large lab restricts a cyber-capable model to vetted users after testing.",
+      "story": "First-quarter results separate AI revenue from AI spending. Tesla describes Optimus progress without the figures needed to judge it. Chinese manufacturers continue to account for most humanoid shipments, mainly to research, education, entertainment and light logistics. Entry-level white-collar recruitment stays weak while headline unemployment remains low.",
+      "market": "A weak set of cash-flow figures and another rise in yields trigger the first notable pullback of the year, concentrated in debt-funded data-centre companies.",
+      "test": "By 30 April 2027, Tesla publishes its first-quarter 2027 shareholder update and that document contains no numerical count of Optimus robots produced."
+    },
+    {
+      "title": "Open weights jump",
+      "models": "Hypothetical: DeepSeek releases its next major generation with downloadable weights and support for Huawei hardware. It trails the best closed models on long autonomous work but is close enough on coding to force price cuts. Google uses its spring developer event to put background agents in front of consumers.",
+      "story": "Export controls look less decisive as Chinese labs gain from efficiency and domestic chips, although supply constrains their hosted services. Washington debates restricting the use of Chinese models by government contractors. Small businesses begin running modest agent teams on their own hardware.",
+      "market": "Cheaper models briefly hurt AI infrastructure shares, then investors decide that lower prices raise usage. Application software benefits most.",
+      "test": "By 31 May 2027, DeepSeek publishes downloadable weights, on an official DeepSeek repository, for a model officially named DeepSeek V5 or a V5 variant."
+    },
+    {
+      "title": "Geneva and the listing window",
+      "models": "Hypothetical: the leading public models can complete many well-specified multi-day digital projects with periodic checks. Reliability still falls sharply when goals are vague. Closed labs keep their strongest systems for internal research and approved partners.",
+      "story": "The Geneva AI Summit on 21-22 June produces broad language on trust, science and access, with no binding limits. The United States keeps its distance from multilateral commitments. OpenAI moves towards a public filing. Warehouses and car plants add humanoids in dozens or hundreds, while conventional robots remain far more productive.",
+      "market": "A receptive listing market and steadier rates carry technology higher. New share supply begins to compete for the same investors.",
+      "test": "By 30 June 2027, a declaration or outcome statement from the Geneva AI Summit is published and the United States is not listed among its endorsing countries."
+    },
+    {
+      "title": "The biggest prospectus",
+      "models": "Hypothetical: a new generation of closed flagships appears, with gains in research, spreadsheets, computer use and robot planning. Open models compress the lag to around six months on common tasks but not on long-horizon autonomy.",
+      "story": "OpenAI's public prospectus gives outsiders the clearest look yet at compute commitments, losses and enterprise demand. The figures are both extraordinary and uncomfortable. Agent-to-agent purchasing grows inside closed business platforms, where permissions and refunds can be controlled.",
+      "market": "Enthusiasm peaks for the first half of the cycle. Nasdaq and the hypothetical robotics basket reach highs for the year so far.",
+      "test": "By 31 July 2027, a registration statement on Form S-1 for OpenAI's initial public offering is publicly available on the SEC's EDGAR system."
+    },
+    {
+      "title": "Robots grow, expectations grow faster",
+      "models": "Hypothetical: vision-language-action models improve quickly with fleet data, and general models plan longer physical tasks. Dexterity, battery life and recovery from mistakes remain limiting. A quiet month for closed releases is filled by Chinese and US open weights.",
+      "story": "Chinese robot makers report rapid sales growth, falling prices and thinner margins. Home robots stay a supervised early-adopter product. In offices, more firms redesign whole processes around agents, which cuts contractor and outsourcing budgets before permanent staff.",
+      "market": "Seasonal weakness, high yields and heavy share issuance produce profit-taking. AI infrastructure falls more than the wider market.",
+      "test": "By 31 August 2027, Unitree Robotics publishes its first-half 2027 results and reports revenue at least 50% higher than in the first half of 2026."
+    },
+    {
+      "title": "The labour argument sharpens",
+      "models": "Hypothetical: agent teams can handle large parts of routine software, claims, bookkeeping and support work. Vendors sell outcomes as well as seats. Another frontier update improves consistency more than peak ability.",
+      "story": "AI-attributed job cuts exceed the previous year's pace, though employers' stated reasons are an imperfect measure. Graduates, contractors and offshore service centres feel the change first. Overall unemployment rises modestly rather than sharply. Politicians propose reporting duties and retraining funds, but little passes.",
+      "market": "The year's deepest pullback arrives as investors question debt-funded compute and slower earnings growth. The S&P 500 gives back most of its 2027 gain.",
+      "test": "By 30 September 2027, Challenger, Gray & Christmas publishes its August 2027 report showing at least 150,000 US job cuts attributed to artificial intelligence for January to August 2027."
+    },
+    {
+      "title": "Spending survives the scare",
+      "models": "Hypothetical: closed labs release autumn flagships built on Rubin-class capacity. Improvements in training efficiency matter as much as size. Leading open weights are good enough for most internal business tasks, moving competition to data, tools and assurance.",
+      "story": "Large technology companies confirm that demand still exceeds capacity in key regions, while power and memory delay projects. Several smaller data-centre developers refinance or sell assets. Robot orders shift from demonstrations to service contracts with uptime terms.",
+      "market": "Results are strong enough to reverse much of September's fall. Investors favour companies funding expansion from cash rather than debt.",
+      "test": "By 31 October 2027, Microsoft, Alphabet, Amazon and Meta have reported July-September 2027 results with combined capital expenditure, on each company's own headline measure, of at least $240 billion."
+    },
+    {
+      "title": "An agent makes the filing",
+      "models": "Hypothetical: labs offer verified agent identities, spending limits and tamper-evident logs as standard. Swarms handle security testing at scale for both attackers and defenders. The strongest cyber models remain access-controlled, but capable open alternatives weaken that barrier.",
+      "story": "A listed company attributes a material breach in part to autonomous AI activity. Insurers tighten terms and boards ask for tested shutdown procedures. European companies hurry to prepare for high-risk rules in recruitment, education and credit. Tesla presents outside Optimus customers, with deliveries small and closely supported.",
+      "market": "Security and governance software outperform. The wider market rises as rate fears ease.",
+      "test": "By 30 November 2027, at least one company has filed an SEC Form 8-K dated in 2027 under Item 1.05 that explicitly says AI agents or autonomous AI were used in, or caused, the reported cybersecurity incident."
+    },
+    {
+      "title": "Useful, uneven, unfinished",
+      "models": "Hypothetical: the best restricted systems contribute materially to AI research, chip design and science, while public models act as dependable colleagues on bounded work. Open weights are widely deployed and still trail on the longest tasks. There is no agreed point at which anyone can declare general intelligence.",
+      "story": "EU obligations for stand-alone high-risk systems begin on 2 December after the earlier delay, with patchy enforcement. Humanoid shipments for the year more than double but remain tiny beside industrial robots. Work has changed faster than employment totals: fewer junior openings, smaller contractor budgets and more time spent checking agents.",
+      "market": "The S&P 500 finishes about 7.5% higher, below most late-2026 strategist targets, after two pullbacks. Robotics leads, with AI infrastructure volatile but positive.",
+      "test": "By 31 December 2027, the EU AI Act's Annex III high-risk obligations have started to apply on 2 December 2027, with no further general postponement having entered into force."
+    }
+  ],
+  "paths": [
+    [
+      100.5,
+      99,
+      101,
+      98.5,
+      101,
+      103,
+      104.5,
+      102.5,
+      100.5,
+      103.5,
+      106,
+      107.5
+    ],
+    [
+      100.5,
+      98.5,
+      101.5,
+      98,
+      102,
+      105,
+      107,
+      103.5,
+      100.5,
+      105,
+      108.5,
+      110
+    ],
+    [
+      98,
+      96,
+      101,
+      95,
+      100,
+      106,
+      110,
+      103,
+      97,
+      104,
+      109,
+      112
+    ],
+    [
+      103,
+      101,
+      106,
+      101,
+      107,
+      111,
+      116,
+      110,
+      104,
+      112,
+      117,
+      121
+    ]
+  ],
+  "reviews": []
+}
