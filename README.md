@@ -2,7 +2,7 @@
 
 [Live journal](https://havardsandvik.github.io/Forecast2027/) · [Review protocol](REVIEW.md)
 
-Two independent subscription tasks propose weekly updates. No model API or API secrets are needed. GitHub Actions validates the files. Review sources and merge each pull request to publish via GitHub Pages (main, /docs, default Jekyll build). An outstanding PR pauses that track. Tests differ between tracks, so outcome counts are descriptive. Track IDs refer to the original model families. Each new edition should report its actual engine.
+Two independent subscription tasks propose weekly updates. No model API or API secrets are needed. GitHub Actions validates the files. Review sources and merge each pull request to publish via GitHub Pages (main, / (root), default Jekyll build). An outstanding PR pauses that track. Tests differ between tracks, so outcome counts are descriptive. Track IDs refer to the original model families. Each new edition should report its actual engine.
 
 ## Claude Code setup
 
@@ -16,4 +16,4 @@ Use the equivalent prompt for Astra with the GitHub connection. Both tasks count
 
 ## Maintenance
 
-Run python3 forecast.py to validate or python3 forecast.py --preview for an offline preview.html. The live docs/index.html embeds the original conversation scenario. docs/editions.json is rendered from docs/_data/editions by Jekyll at publication. Keep template.html aligned with docs/index.html for offline builds. Do not add .nojekyll.
+Run python3 forecast.py to validate or python3 forecast.py --preview for an offline preview.html. The live docs/index.html embeds the original conversation scenario. The root index.html includes docs/index.html. The editions.json feed is rendered from docs/_data/editions by Jekyll at publication. Keep template.html aligned with docs/index.html for offline builds. Do not add .nojekyll.
