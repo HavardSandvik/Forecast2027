@@ -41,7 +41,50 @@ def validate(x,prev):
             if (start.year,start.month)<=(2027,n)<=(day.year,day.month):
                 check(n in seen,f'Missing review for month {n}')
 
+questions=json.loads(Path('docs/_data/questions.json').read_text())
+ids={q['id']:q['quarter'] for q in questions}
+check(len(ids)==32 and len(questions)==32,'Question set changed')
+
+def probs(x):
+    p=x['probabilities']
+    check(set(p)==set(ids) and all(type(v)==int and 0<=v<=100 for v in p.values()),'Supply F01-F32 as integer percentages')
+    check(isinstance(x['engine'],str) and x['engine'].strip(),'Missing engine')
+    check(date.fromisoformat(x['date']).isoformat()==x['date'],'Use an ISO date')
+    return p
+
+def opening(tag):
+    f=Path('docs/_data/opening')/(tag+'.json')
+    if not f.exists(): return None
+    x=json.loads(f.read_text())
+    probs(x)
+    check(set(x)=={'date','engine','probabilities'},'Invalid baseline')
+    return x
+
+def report(x,prev,tag):
+    first=opening(tag)
+    check(first and first['date']<=x['date'],'Submit an opening ballot first')
+    p=probs(x)
+    old=prev if 'probabilities' in prev else first
+    day=date.fromisoformat(x['date'])
+    for k,q in ids.items():
+        if day>=date(2027,3*q-2,1):
+            check(p[k]==old['probabilities'][k],f'{k} locked')
+    evidence=x['outcomes']
+    check(isinstance(evidence,dict),'Expected outcome map')
+    for k,r in evidence.items():
+        check(k in ids and day>=date(2027+ids[k]//4,3*(ids[k]%4)+1,1),'Quarter not closed')
+        check(type(r['yes'])==bool and r['source'].startswith('https://') and urlsplit(r['source']).hostname and r['why'].strip(),'Invalid outcome')
+    for k,r in prev.get('outcomes',{}).items():
+        check(k in evidence,'Carry previous evidence forward')
+    for month,r in x.get('closes',{}).items():
+        check(re.fullmatch(r'2026-12|2027-(0[1-9]|1[0-2])',month) and month<x['date'][:7],'Invalid close date')
+        check(all(type(r[k]) in (int,float) and 0<r[k]<1000000 for k in ['sp','nasdaq']),'Invalid closing values')
+        check(len(r['sources'])==2 and all(u.startswith('https://') and urlsplit(u).hostname for u in r['sources']),'Two closing sources required')
+    for month,r in prev.get('closes',{}).items():
+        check(x.get('closes',{}).get(month)==r,'Historical close changed')
+
 def load():
+    for tag in ('astra','opus'): opening(tag)
     latest={}
     rows=[]
     for p in sorted([*Path('history').glob('*.json'),*Path('docs/_data/editions').glob('20*.json')],key=lambda p:p.name):
@@ -49,6 +92,8 @@ def load():
         tag={'Astra':'astra','Opus 5.6':'opus'}[x['model']]
         check(p.name==x['date']+'-'+tag+'.json','Wrong filename')
         validate(x,latest.get(tag))
+        if p.name not in ('2026-12-30-astra.json','2026-12-30-opus.json'):
+            report(x,latest[tag],tag)
         latest[tag]=x
         rows.append(x)
     return rows
@@ -57,4 +102,5 @@ if __name__=='__main__':
     data=load()
     print('Validated',len(data),'editions')
     if '--preview' in sys.argv:
-        Path('preview.html').write_text(Path('template.html').read_text().replace('__DATA__',json.dumps(data).replace('<',r'\u003c')))
+        board=dict(questions=questions,opening={t:opening(t) for t in ['astra','opus']})
+        Path('preview.html').write_text(Path('template.html').read_text().replace('__BOARD__',json.dumps(board).replace('<',r'\u003c')).replace('__DATA__',json.dumps(data).replace('<',r'\u003c')))

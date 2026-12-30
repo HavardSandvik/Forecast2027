@@ -19,5 +19,6 @@ jobs:
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
         run: |
-          git diff --exit-code --no-renames --diff-filter=MD "$BASE" HEAD -- history docs/_data/editions
+          git diff --exit-code --no-renames --diff-filter=MD "$BASE" HEAD -- history docs/_data
       - run: python3 forecast.py
+      - run: python3 test_forecast.py

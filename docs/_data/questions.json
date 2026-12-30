@@ -1,0 +1,226 @@
+[
+  {
+    "id": "F01",
+    "quarter": 1,
+    "topic": "Models",
+    "title": "Will OpenAI release a GPT-7 model?",
+    "rule": "A generally available paid API model with GPT-7 in its official product name. Exclude previews and invitation-only access."
+  },
+  {
+    "id": "F02",
+    "quarter": 1,
+    "topic": "Open weights",
+    "title": "Will Alibaba publish a new Qwen model of at most 40B parameters?",
+    "rule": "A new base or instruct checkpoint on the official Qwen Hugging Face account, with full downloadable weights. Use total parameters, including inactive experts. Exclude quantisations and repackaging."
+  },
+  {
+    "id": "F03",
+    "quarter": 1,
+    "topic": "Agents",
+    "title": "Will two major labs launch background agent features?",
+    "rule": "At least two of OpenAI, Google DeepMind and Anthropic announce newly available features letting a task continue after the user closes the client. Count one per lab."
+  },
+  {
+    "id": "F04",
+    "quarter": 1,
+    "topic": "Robotics",
+    "title": "Will BMW or Mercedes announce a new humanoid deployment?",
+    "rule": "A manufacturer press release naming a production plant and a newly started humanoid shift on the line or in logistics. Exclude demos and plans."
+  },
+  {
+    "id": "F05",
+    "quarter": 1,
+    "topic": "Policy",
+    "title": "Will the US issue a new AI chip export rule?",
+    "rule": "A final or interim final BIS rule published in the Federal Register changing export licensing for advanced computing chips to China. Exclude proposals."
+  },
+  {
+    "id": "F06",
+    "quarter": 1,
+    "topic": "Labour",
+    "title": "Will US payrolls shrink in a first estimate?",
+    "rule": "At least one BLS Employment Situation report published in the quarter shows a negative first estimate of monthly seasonally adjusted total nonfarm payroll change. Exclude revisions."
+  },
+  {
+    "id": "F07",
+    "quarter": 1,
+    "topic": "Markets",
+    "title": "Will the S&P 500 finish Q1 below its 2026 close?",
+    "rule": "Last Q1 close strictly below the final 2026 close."
+  },
+  {
+    "id": "F08",
+    "quarter": 1,
+    "topic": "Markets",
+    "title": "Will the Nasdaq beat the S&P 500 in Q1?",
+    "rule": "Nasdaq Composite quarterly percentage price return strictly exceeds the S&P 500 return."
+  },
+  {
+    "id": "F09",
+    "quarter": 2,
+    "topic": "Models",
+    "title": "Will Anthropic launch a Claude 6 family model?",
+    "rule": "Anthropic makes a model with major version 6 generally available via its own API for the first time during Q2. Exclude previews."
+  },
+  {
+    "id": "F10",
+    "quarter": 2,
+    "topic": "Open weights",
+    "title": "Will a new DeepSeek flagship ship with weights?",
+    "rule": "The official DeepSeek Hugging Face account releases a new checkpoint of at least 300B total parameters with downloadable weights. Exclude conversions and quantisations."
+  },
+  {
+    "id": "F11",
+    "quarter": 2,
+    "topic": "Agents",
+    "title": "Will OpenAI or Anthropic document a 100-agent run?",
+    "rule": "A first-party technical publication describes one completed software project with at least 100 simultaneous AI agents. A stated maximum capacity alone is insufficient."
+  },
+  {
+    "id": "F12",
+    "quarter": 2,
+    "topic": "Robotics",
+    "title": "Will a US warehouse operator report 100 humanoids in use?",
+    "rule": "An operator publicly reports at least 100 bipedal humanoids performing warehouse work in the US at the same time. Units ordered or delivered alone do not count."
+  },
+  {
+    "id": "F13",
+    "quarter": 2,
+    "topic": "Policy",
+    "title": "Will the EU publish binding new AI Act implementation rules?",
+    "rule": "A Commission implementing or delegated regulation referring to Regulation (EU) 2024/1689 as its legal basis appears in the Official Journal. Exclude guidance."
+  },
+  {
+    "id": "F14",
+    "quarter": 2,
+    "topic": "Labour",
+    "title": "Will US unemployment reach 5% in a Q2 release?",
+    "rule": "Any BLS Employment Situation release in Q2 first reports a seasonally adjusted headline U-3 rate of at least 5.0% for its newest month."
+  },
+  {
+    "id": "F15",
+    "quarter": 2,
+    "topic": "Markets",
+    "title": "Will the S&P 500 suffer a 10% drawdown in Q2?",
+    "rule": "A Q2 closing level is at least 10% below the maximum preceding close since the final 2026 session, including that session."
+  },
+  {
+    "id": "F16",
+    "quarter": 2,
+    "topic": "Markets",
+    "title": "Will the Nasdaq finish June down 10% year to date?",
+    "rule": "Final June Nasdaq Composite close at or below 90% of the final 2026 close."
+  },
+  {
+    "id": "F17",
+    "quarter": 3,
+    "topic": "Models",
+    "title": "Will Google launch a Gemini 5 family model?",
+    "rule": "A Gemini model with major version 5 becomes generally available for the first time on the Gemini API in Q3. Exclude previews."
+  },
+  {
+    "id": "F18",
+    "quarter": 3,
+    "topic": "Open weights",
+    "title": "Will a US lab release a new 70B-plus open model?",
+    "rule": "OpenAI, Google, Meta or NVIDIA releases a new downloadable language model checkpoint of at least 70B total parameters on its official website or Hugging Face account. Exclude conversions."
+  },
+  {
+    "id": "F19",
+    "quarter": 3,
+    "topic": "Agents",
+    "title": "Will a frontier lab quantify AI-led training savings?",
+    "rule": "A first-party OpenAI, Google DeepMind or Anthropic technical report credits an agent-designed change with at least 10% less training compute at matched model quality in a measured experiment."
+  },
+  {
+    "id": "F20",
+    "quarter": 3,
+    "topic": "Robotics",
+    "title": "Will a sub-$20k humanoid secure an industrial customer?",
+    "rule": "A maker announces a named paying industrial customer for a bipedal humanoid with two arms and a published US dollar purchase price below $20,000. Exclude leases and preorders."
+  },
+  {
+    "id": "F21",
+    "quarter": 3,
+    "topic": "Policy",
+    "title": "Will a US bill target distribution of AI weights?",
+    "rule": "A bill introduced in either chamber and listed on Congress.gov explicitly requires permission for, or prohibits, release or export of AI model weights. Exclude hardware-only bills."
+  },
+  {
+    "id": "F22",
+    "quarter": 3,
+    "topic": "Labour",
+    "title": "Will job cuts explicitly linked to AI exceed 10,000 in a month?",
+    "rule": "A monthly US Challenger Job Cuts report issued during Q3 explicitly attributes over 10,000 announced cuts to AI in one month. Exclude annual totals."
+  },
+  {
+    "id": "F23",
+    "quarter": 3,
+    "topic": "Markets",
+    "title": "Will the Nasdaq gain at least 10% in Q3?",
+    "rule": "Nasdaq Composite Q3 price return is at least 10% relative to the last June close."
+  },
+  {
+    "id": "F24",
+    "quarter": 3,
+    "topic": "Markets",
+    "title": "Will the S&P 500 end September below its June close?",
+    "rule": "Final September close strictly below the last June close."
+  },
+  {
+    "id": "F25",
+    "quarter": 4,
+    "topic": "Models",
+    "title": "Will OpenAI launch a GPT-8 family model?",
+    "rule": "A model with GPT-8 in its official name becomes generally available via OpenAI API for the first time in Q4. Exclude previews."
+  },
+  {
+    "id": "F26",
+    "quarter": 4,
+    "topic": "Open weights",
+    "title": "Will Alibaba release a Qwen 6 model with weights?",
+    "rule": "A new Qwen major version 6 language checkpoint appears on the official Qwen Hugging Face account with full downloadable weights. Exclude conversions."
+  },
+  {
+    "id": "F27",
+    "quarter": 4,
+    "topic": "Agents",
+    "title": "Will an agent run a week-long engineering project?",
+    "rule": "OpenAI, Google DeepMind or Anthropic publishes evidence of a completed software engineering task lasting at least seven elapsed days without human instructions after launch. Exclude aggregate agent-hours."
+  },
+  {
+    "id": "F28",
+    "quarter": 4,
+    "topic": "Robotics",
+    "title": "Will a manufacturer report 10,000 humanoids shipped?",
+    "rule": "A manufacturer publicly reports at least 10,000 cumulative external deliveries of full-size bipedal humanoids at least 1.4 m tall. Exclude orders, planned capacity and internal use."
+  },
+  {
+    "id": "F29",
+    "quarter": 4,
+    "topic": "Policy",
+    "title": "Will EU Annex III high-risk rules apply by year-end?",
+    "rule": "On 31 December the main provider obligations for Annex III high-risk AI systems apply under the EU AI Act, per EUR-Lex consolidated law. A postponement past 2027 counts as No."
+  },
+  {
+    "id": "F30",
+    "quarter": 4,
+    "topic": "Labour",
+    "title": "Will US unemployment reach 5.5% in a Q4 release?",
+    "rule": "Any BLS Employment Situation release issued in Q4 first reports a seasonally adjusted headline U-3 rate of at least 5.5% for its newest month."
+  },
+  {
+    "id": "F31",
+    "quarter": 4,
+    "topic": "Markets",
+    "title": "Will the S&P 500 finish 2027 lower?",
+    "rule": "Final 2027 close strictly below the final 2026 close."
+  },
+  {
+    "id": "F32",
+    "quarter": 4,
+    "topic": "Markets",
+    "title": "Will the Nasdaq lag the S&P 500 by five points or more?",
+    "rule": "Nasdaq Composite calendar-year price return minus S&P 500 calendar-year price return is at most minus five percentage points."
+  }
+]

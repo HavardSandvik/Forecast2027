@@ -1,0 +1,4 @@
+---
+layout: null
+---
+{"questions":{{ site.data.questions | jsonify }},"opening":{{ site.data.opening | jsonify }}}

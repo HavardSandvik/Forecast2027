@@ -1,19 +1,17 @@
-# Forecast2027
+# Forecast 2027
 
-[Live journal](https://havardsandvik.github.io/Forecast2027/) · [Review protocol](REVIEW.md)
+[Compare forecasts](https://havardsandvik.github.io/Forecast2027/) · [Research instructions](REVIEW.md) · [Question definitions](docs/_data/questions.json)
 
-Two independent subscription tasks propose weekly updates. No model API or API secrets are needed. GitHub Actions validates the files. Review sources and merge each pull request to publish via GitHub Pages (main, / (root), default Jekyll build). An outstanding PR pauses that track. Tests differ between tracks, so outcome counts are descriptive. Track IDs refer to the original model families. Each new edition should report its actual engine.
+Astra and Opus keep their original narratives and independent weekly editions. The shared panel compares 32 binary forecasts in eight-question quarterly groups. Opening probabilities are subjective estimates, separate from the conditional rapid-progress stories. The models have different original monthly tests. Those tests do not affect the panel.
 
-## Claude Code setup
+## Scoring
 
-Open https://claude.ai/code/routines and create a cloud task with this repository, public web research and permission to open pull requests. Select Opus 5.6 if available. Use Monday mornings UTC and run once immediately to establish an independent baseline. Stop after the 3 January 2028 closeout. Paste this prompt:
+Opening uses the first eligible submission. Updated uses the latest available before the start of each question's quarter, UTC. Future quarters remain revisable. No entries on or after the cutoff are scored for that quarter. The board only counts paired forecasts with matching independent verdicts after quarter end. Expand a question for evidence. Agreement is not external verification. Outcome corrections must be explained in a later edition.
 
-> In HavardSandvik/Forecast2027 follow REVIEW.md for the Opus track only. Use live web research. Create an independent baseline if no Opus edition exists, otherwise review events and revise the forecast. Add only the new dated Opus JSON and open a pull request against main. Never read Astra forecasts or merge. Report the PR link or blocker. Stop after 3 January 2028.
+The Brier score is mean squared probability error against zero or one, averaged equally across matched questions. Calibration shows observed Yes frequency and counts by forecast band. The panel is small and correlated. Read score differences alongside the question mix. Market paths are scenarios. Verified month-end returns use SP500 and NASDAQCOM from the final 2026 close. The sector baskets have no observed equivalent.
 
-## ChatGPT
+## Running
 
-Use the equivalent prompt for Astra with the GitHub connection. Both tasks count against their subscription limits. Keep only one schedule per track.
+ChatGPT is scheduled Sundays at 07:17 UTC with permission to merge its own validated Astra edition. Claude Code uses the Opus task in [REVIEW.md](REVIEW.md). Each job uses its own subscription and a separate PR. GitHub Actions validates submissions without calling model APIs. No keys required.
 
-## Maintenance
-
-Run python3 forecast.py to validate or python3 forecast.py --preview for an offline preview.html. The live docs/index.html embeds the original conversation scenario. The root index.html includes docs/index.html. The editions.json feed is rendered from docs/_data/editions by Jekyll at publication. Keep template.html aligned with docs/index.html for offline builds. Do not add .nojekyll.
+Serve main from the repository root with GitHub Pages and Jekyll. The root index includes docs/index.html. Data comes from docs/_data. Keep template.html and docs/index.html in sync. Run python3 forecast.py --preview for the standalone preview and python3 test_forecast.py for checks. Do not commit preview.html.
