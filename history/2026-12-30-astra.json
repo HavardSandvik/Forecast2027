@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-30",
+  "model": "Astra",
+  "note": "Original conversation scenario. The monthly tests were added to make the narrative measurable.",
+  "reviews": [],
+  "months": [
+    {
+      "title": "The agent explosion",
+      "models": "GPT-6.4 Astra, Gemini 4.5, DeepSeek V4.2",
+      "story": "Developers leave agents running overnight across several projects. Open frameworks narrow the gap with proprietary tools while robotics demonstrations move into unfamiliar settings.",
+      "market": "Memory and power suppliers gain as more agents run concurrently.",
+      "test": "At least two of OpenAI, Google and Anthropic announce a new background agent feature in January."
+    },
+    {
+      "title": "The open-weight shock",
+      "models": "Opus 5.7, GLM 5.5, Kimi K3",
+      "story": "A Chinese release makes private inference competitive for everyday work. Teams keep sensitive tasks local and reserve frontier APIs for difficult decisions.",
+      "market": "Investors mark down the prices frontier labs can charge. Chips sell off first.",
+      "test": "A Chinese lab publishes downloadable weights and reports matching or beating Opus 5.6 on a named coding benchmark in February."
+    },
+    {
+      "title": "The software factory",
+      "models": "GPT-7, Claude 6, Gemini 4.5 Deep Think",
+      "story": "One agent plans a migration, several implement it, and a separate team checks their work. Bottlenecks move to defining requirements and accepting the result.",
+      "market": "Cloud usage rises while software vendors face cheaper substitutes.",
+      "test": "A lab publishes a March case study of multiple agents collaborating on one software project for at least 48 hours."
+    },
+    {
+      "title": "Hiring slows",
+      "models": "GPT-7 Mini, Sonnet 6, Qwen4.5",
+      "story": "Cheaper models make routine automation viable. Banks and consultancies leave junior vacancies unfilled. Robot suppliers shorten the time needed to teach a warehouse task.",
+      "market": "Margins improve initially. Staffing firms and outsourcers lose orders.",
+      "test": "Two listed employers each announce at least 1,000 job cuts in April explicitly citing AI."
+    },
+    {
+      "title": "A swarm incident",
+      "models": "Gemini 5, DeepSeek V5, Claude 6.1",
+      "story": "Several agents act within their individual permissions but together trigger a costly error. Regulators ask who authorised the combined transaction and how it can be reversed.",
+      "market": "Demand shifts towards identity management and audit systems.",
+      "test": "A company or regulator discloses a loss exceeding $1m attributed to interacting AI agents in May."
+    },
+    {
+      "title": "The price of intelligence",
+      "models": "GPT-7.2, Qwen5, GLM 6",
+      "story": "Private models handle routine implementation. Companies route only disputed or difficult cases to expensive frontier models. Labs respond with discounts.",
+      "market": "Investors question whether volume growth can cover infrastructure commitments.",
+      "test": "A major US lab cuts the list price of an existing flagship model by at least 30% in June for both input and output."
+    },
+    {
+      "title": "AI improves its successors",
+      "models": "GPT-7.5, Claude 6.5",
+      "story": "Research agents design experiments, tune kernels and compare results. Faster iteration brings the next release forward, although training runs still consume scarce capacity.",
+      "market": "Demand for compute rebounds as laboratories run more experiments.",
+      "test": "A frontier lab publishes a July report crediting an agent with a measured improvement in training efficiency."
+    },
+    {
+      "title": "The warehouse test",
+      "models": "Gemini Robotics successor, Helix 3",
+      "story": "A skill learned at one warehouse transfers to another. At $18,000 annual cost and 4,000 productive hours, the illustrative cost is $4.50 per hour. Intervention time determines whether that holds.",
+      "market": "Automation suppliers rally as buyers start ordering for multiple sites.",
+      "test": "A manufacturer announces a commercial humanoid priced below US$20,000 in August with a named industrial customer."
+    },
+    {
+      "title": "The demand problem",
+      "models": "GPT-8, Claude 7, DeepSeek V6",
+      "story": "Firms report more output per worker. Slower hiring starts to weigh on household demand, putting revenue forecasts under pressure even as unit costs fall.",
+      "market": "Credit spreads widen and discretionary stocks weaken.",
+      "test": "The first US payroll release published in September reports negative monthly nonfarm payroll growth."
+    },
+    {
+      "title": "Pressure on open weights",
+      "models": "Gemini 5.5, Qwen5.5",
+      "story": "Downloadable models complicate enforcement via hosted APIs. Governments debate whether rules should apply to model distribution or specific uses.",
+      "market": "Regulatory uncertainty raises financing costs for leveraged operators.",
+      "test": "A US federal or EU legislative proposal introduced in October explicitly restricts distribution of frontier model weights."
+    },
+    {
+      "title": "The cost of capacity",
+      "models": "Claude 7.2, GPT-8.3",
+      "story": "Customers negotiate cheaper inference just as new capacity comes online. Falling rental income makes refinancing difficult for operators carrying expensive debt.",
+      "market": "A cut to spending plans hits chipmakers and data centre suppliers.",
+      "test": "At least one of Amazon, Alphabet, Meta or Microsoft cuts previously published annual capex guidance in November."
+    },
+    {
+      "title": "Productivity spreads",
+      "models": "GPT-8.5, Gemini 6, Qwen6",
+      "story": "Small firms run research, development and support with a handful of supervisors. Enterprise buyers demand an audit trail for high-risk decisions. Household robotics still lags factories.",
+      "market": "Investors anticipate policy support and broader productivity gains.",
+      "test": "The S&P 500 price index closes December at least 5% above its November close."
+    }
+  ],
+  "paths": [
+    [
+      103,
+      98,
+      101,
+      104,
+      99,
+      94,
+      100,
+      105,
+      95,
+      89,
+      84,
+      93
+    ],
+    [
+      105,
+      95,
+      100,
+      103,
+      95,
+      87,
+      98,
+      105,
+      91,
+      82,
+      74,
+      86
+    ],
+    [
+      110,
+      93,
+      105,
+      112,
+      104,
+      90,
+      115,
+      125,
+      108,
+      85,
+      65,
+      81
+    ],
+    [
+      112,
+      108,
+      115,
+      125,
+      120,
+      123,
+      135,
+      165,
+      145,
+      132,
+      115,
+      142
+    ]
+  ]
+}
