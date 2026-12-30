@@ -1,9 +1,19 @@
 # Forecast2027
 
-Open docs/index.html directly. Rebuild with Python 3.10+ using `python3 forecast.py`. Edit template.html for layout. Each history file is an independent dated snapshot.
+[Live journal](https://havardsandvik.github.io/Forecast2027/) · [Review protocol](REVIEW.md)
 
-1. Push all files including .github to main. Under Settings > Pages choose Deploy from a branch, main, /docs. Expected address https://havardsandvik.github.io/Forecast2027/
-2. Under Settings > Actions > General allow GitHub Actions to create pull requests. Add OPENAI_API_KEY and ANTHROPIC_API_KEY as repository Actions secrets. Never put them into files. Each configured API incurs model and web search usage. Missing providers are skipped.
-3. Run Actions > Weekly forecast > Run workflow to initialise Opus. The first Opus edition uses its actual generation date. Review the JSON, verify linked sources and merge the PR to publish. Close or merge before the next run. The Monday 07:17 UTC job catches up from the last merged edition through the first week of January 2028. Failures can be retried manually. Check Actions if no PR appears. Disable the workflow when finished.
+Two independent subscription tasks propose weekly updates. No model API or API secrets are needed. GitHub Actions validates the files. Review sources and merge each pull request to publish via GitHub Pages (main, /docs, default Jekyll build). An outstanding PR pauses that track. Tests differ between tracks, so outcome counts are descriptive. Track IDs refer to the original model families. Each new edition should report its actual engine.
 
-Astra starts with the conversation scenario, condensed for display. The tests are editorial additions. Each model uses its own tests, so outcomes are descriptive, not comparable accuracy scores. Once a month starts its story and projected levels freeze. Later assessments appear under weekly reviews. Each run sends only the provider's latest own edition and shared instructions. Web search is required. Model assessments and URLs need human verification. The first edition of a late entrant cannot be scored retrospectively.
+## Claude Code setup
+
+Open https://claude.ai/code/routines and create a cloud task with this repository, public web research and permission to open pull requests. Select Opus 5.6 if available. Use Monday mornings UTC and run once immediately to establish an independent baseline. Stop after the 3 January 2028 closeout. Paste this prompt:
+
+> In HavardSandvik/Forecast2027 follow REVIEW.md for the Opus track only. Use live web research. Create an independent baseline if no Opus edition exists, otherwise review events and revise the forecast. Add only the new dated Opus JSON and open a pull request against main. Never read Astra forecasts or merge. Report the PR link or blocker. Stop after 3 January 2028.
+
+## ChatGPT
+
+Use the equivalent prompt for Astra with the GitHub connection. Both tasks count against their subscription limits. Keep only one schedule per track.
+
+## Maintenance
+
+Run python3 forecast.py to validate or python3 forecast.py --preview for an offline preview.html. The live docs/index.html embeds the original conversation scenario. docs/editions.json is rendered from docs/_data/editions by Jekyll at publication. Keep template.html aligned with docs/index.html for offline builds. Do not add .nojekyll.
